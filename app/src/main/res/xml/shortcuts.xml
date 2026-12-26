@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="add" android:enabled="true" android:icon="@drawable/ic_shortcut_add" android:shortcutShortLabel="@string/add_expense">
+        <intent android:action="app.daybook.expenses.ADD" android:targetPackage="app.daybook.expenses" android:targetClass="app.daybook.expenses.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="todo" android:enabled="true" android:icon="@drawable/ic_shortcut_todo" android:shortcutShortLabel="@string/add_todo">
+        <intent android:action="app.daybook.expenses.ADD_TODO" android:targetPackage="app.daybook.expenses" android:targetClass="app.daybook.expenses.MainActivity" />
+    </shortcut>
+</shortcuts>

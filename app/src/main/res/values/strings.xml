@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daybook</string>
+    <string name="add_expense">Add expense</string>
+    <string name="add_todo">Add to-do</string>
+    <string name="spent_today">Spent today</string>
+    <string name="widget_about">What you spent today, with a button to add more</string>
+    <string name="reminders">Reminders</string>
+    <string name="reminders_about">Your pinned reminders and what is due today</string>
+</resources>
