@@ -4,8 +4,6 @@
 
 A private money diary for Android: spending, income, budgets, loans, savings goals, investments, family support, tours with shared costs, to-dos, reminders and invitation cards with your own photo. Native Kotlin and Jetpack Compose, with a Room (SQLite) database on the phone. No accounts, no internet permission.
 
-Developed by Adnan.
-
 ## Screens
 
 
