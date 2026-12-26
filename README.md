@@ -8,7 +8,6 @@ Developed by Adnan.
 
 ## Screens
 
-All names and amounts are samples.
 
 | | | | |
 | --- | --- | --- | --- |
